@@ -1,0 +1,2 @@
+
+int minCost(int [], int);
