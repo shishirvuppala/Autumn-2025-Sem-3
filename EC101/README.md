@@ -1,8 +1,8 @@
 # Logistics
-Course hours: Slot 6  
-Mon 3:30-5:00, Thur 3:30-5:00
+Course hours: Slot 9    
+Mon 3:30-5:00, Thur 3:30-5:00   
 
-Location: LA001
+Location: LA001   
 
 ## Evaluation
 

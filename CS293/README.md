@@ -1,7 +1,7 @@
 # Logistics
-Fri 14:00-17:00
-
-Location: SL01/SL02/SL03
+Fri 14:00-17:00    
+Location: SL01/SL02/SL03   
+Prof. Ashutosh Kumar Gupta   
 
 ## Evaluation
 

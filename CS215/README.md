@@ -1,10 +1,9 @@
 # Logistics
-Course hours: Slot 3
-Mon 10:35-11:30, Tue 11:35-12:30, Thu 8:30-9:25
+Course hours: Slot 3     
+Mon 10:35-11:30, Tue 11:35-12:30, Thu 8:30-9:25    
+Prof. Ajit Rajwade
 
 Location: LA002
-
-Prof. Ajit Rajwade
 
 Tutorials had no fixed schedule but used to happen in the 2 weeks before midsem and endsem
 
@@ -17,6 +16,8 @@ Tutorials had no fixed schedule but used to happen in the 2 weeks before midsem 
 **Midsem**  - 25%   
 **Quiz 2** - 7.5% 
 **Endsem** - 30% 
+
+Assignments were done in teams of 2
 
 ### Dates
 

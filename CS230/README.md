@@ -1,10 +1,11 @@
 # Logistics
-Course hours: Slot 2  
-Mon 09:30-10:25, Tue 10:35-11:30, Thu 11:35-12:30
+Course hours: Slot 2   
+Mon 09:30-10:25, Tue 10:35-11:30, Thu 11:35-12:30   
+Prof. Sayandeep Saha    
 
-Location: LH101
+Location: LH101    
 
-Certain class slots were used for tutorials
+Certain class slots were used for tutorials    
 
 ## Evaluation
 
@@ -13,7 +14,7 @@ Certain class slots were used for tutorials
 **Quiz 1**  - 15%   
 **Midsem**  - 30%    
 **Quiz 2** - 15%    
-**Endsem** - 40% 
+**Endsem** - 40%  
 
 ### Dates
 

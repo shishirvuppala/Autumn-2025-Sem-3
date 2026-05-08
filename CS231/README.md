@@ -1,7 +1,7 @@
 # Logistics
 Tue 14:00-17:00
-
 Location: SL02
+Prof. Biswabandan Panda
 
 ## Evaluation
 

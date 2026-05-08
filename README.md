@@ -41,7 +41,7 @@ This is a collection of resources given by the professors at IIT Bombay for the 
       <tr>
         <td colspan="2">Wednesday</td>
         <td colspan="2"> </td>
-        <td colspan="3">Minor Slot</td>
+        <td colspan="3">cs405</td>
         <td colspan="3">CS213</td>
         <td colspan="2"> </td>
         <td colspan="2"> </td>
@@ -59,7 +59,7 @@ This is a collection of resources given by the professors at IIT Bombay for the 
     <tr>
         <td colspan="2">Friday</td>
         <td colspan="2"> </td>
-        <td colspan="3">Minor Slot</td>
+        <td colspan="3">CS405</td>
         <td colspan="3"> CS213 </td>
         <td colspan="6"> CS293 </td>
     </tr>
@@ -71,6 +71,9 @@ Legend:
     <td>Course</td>
     <td>Name</td>
     <td>Credits</td>
+  </tr>
+  <tr>
+    <th colspan="3" style="text-align: center;">CORE</th>
   </tr>
   <tr>
     <td>CS213</td>
@@ -107,7 +110,16 @@ Legend:
     <td>Economics</td>
     <td> 6 </td>
   </tr>
+  <tr>
+    <th colspan="3" style="text-align: center;">ELECTIVES</th>
+  </tr>
+  <tr>
+    <td>CS405</td>
+    <td>Game Theory and Algorithmic Mechanism Design</td>
+    <td> 6 </td>
+  </tr>
 </table>
 
-Total Core Credits : 36
-
+Total Core Credits : 36   
+Elective Credits I took: 6   
+Total Credits: 42
