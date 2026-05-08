@@ -41,7 +41,7 @@ This is a collection of resources given by the professors at IIT Bombay for the 
       <tr>
         <td colspan="2">Wednesday</td>
         <td colspan="2"> </td>
-        <td colspan="3">cs405</td>
+        <td colspan="3">CS405</td>
         <td colspan="3">CS213</td>
         <td colspan="2"> </td>
         <td colspan="2"> </td>

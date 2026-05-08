@@ -9,7 +9,7 @@ Location: LA002
 
 ### Weightage
 
-**Scribe SUbmission** - 10%   
+**Scribe Submission** - 10%   
 **Quiz 1**  - 15%     
 **Midsem**  - 30%     
 **Quiz 2** - 15%      
