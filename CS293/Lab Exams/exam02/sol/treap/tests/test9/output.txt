@@ -1,0 +1,1252 @@
+New Treap created. ID: 0
+Element 425 inserted successfully.
+Element 1072 inserted successfully.
+Element 1594 inserted successfully.
+Element 1558 inserted successfully.
+Element 79 inserted successfully.
+Element 1925 inserted successfully.
+Element 455 inserted successfully.
+Element 1246 inserted successfully.
+Element 1313 inserted successfully.
+Element 1363 inserted successfully.
+Element 1382 inserted successfully.
+Element 131 inserted successfully.
+Element 819 inserted successfully.
+Element 703 inserted successfully.
+Element 1767 inserted successfully.
+Element 1485 inserted successfully.
+Element 1089 inserted successfully.
+Element 35 inserted successfully.
+Element 421 inserted successfully.
+Element 960 inserted successfully.
+Element 737 inserted successfully.
+Element 1366 inserted successfully.
+Element 713 inserted successfully.
+Element 148 inserted successfully.
+Element 59 inserted successfully.
+Element 1990 inserted successfully.
+Element 468 inserted successfully.
+Element 1202 inserted successfully.
+Element 308 inserted successfully.
+Element 1844 inserted successfully.
+Element 1162 inserted successfully.
+Element 1208 inserted successfully.
+Element 1124 inserted successfully.
+Element 1879 inserted successfully.
+Element 352 inserted successfully.
+Element 153 inserted successfully.
+Element 1669 inserted successfully.
+Element 1994 inserted successfully.
+Element 453 inserted successfully.
+Element 398 inserted successfully.
+Element 1593 inserted successfully.
+Element 736 inserted successfully.
+Element 367 inserted successfully.
+Element 1238 inserted successfully.
+Element 1 inserted successfully.
+Element 676 inserted successfully.
+Element 1551 inserted successfully.
+Element 371 inserted successfully.
+Element 971 inserted successfully.
+Element 1971 inserted successfully.
+Element 52 inserted successfully.
+Element 1687 inserted successfully.
+Element 548 inserted successfully.
+Element 195 inserted successfully.
+Element 381 inserted successfully.
+Element 485 inserted successfully.
+Element 1555 inserted successfully.
+Element 132 inserted successfully.
+Element 1468 inserted successfully.
+Element 1051 inserted successfully.
+Element 1207 inserted successfully.
+Element 146 inserted successfully.
+Element 384 inserted successfully.
+Element 1733 inserted successfully.
+Element 432 inserted successfully.
+Element 353 inserted successfully.
+Element 1861 inserted successfully.
+Element 1247 inserted successfully.
+Element 1993 inserted successfully.
+Element 1200 inserted successfully.
+Element 1706 inserted successfully.
+Element 740 inserted successfully.
+Element 1130 inserted successfully.
+Element 1886 inserted successfully.
+Element 546 inserted successfully.
+Element 232 inserted successfully.
+Element 1408 inserted successfully.
+Element 1085 inserted successfully.
+Element 374 inserted successfully.
+Element 746 inserted successfully.
+Element 1129 inserted successfully.
+Element 1168 inserted successfully.
+Element 188 inserted successfully.
+Element 1304 inserted successfully.
+Element 1336 inserted successfully.
+Element 31 inserted successfully.
+Element 518 inserted successfully.
+Element 1635 inserted successfully.
+Element 1470 inserted successfully.
+Element 458 inserted successfully.
+Element 11 inserted successfully.
+Element 648 inserted successfully.
+Element 673 inserted successfully.
+Element 1024 inserted successfully.
+Element 1740 inserted successfully.
+Element 751 inserted successfully.
+Element 1976 inserted successfully.
+Element 1938 inserted successfully.
+Element 1266 inserted successfully.
+Element 1703 inserted successfully.
+Element 161 inserted successfully.
+Element 826 inserted successfully.
+Element 1586 inserted successfully.
+Element 1396 inserted successfully.
+Element 925 inserted successfully.
+Element 211 inserted successfully.
+Element 1438 inserted successfully.
+Element 959 inserted successfully.
+Element 621 inserted successfully.
+Element 1451 inserted successfully.
+Element 589 inserted successfully.
+Element 1029 inserted successfully.
+Element 1372 inserted successfully.
+Element 1279 inserted successfully.
+Element 48 inserted successfully.
+Element 936 inserted successfully.
+Element 1390 inserted successfully.
+Element 454 inserted successfully.
+Element 1991 inserted successfully.
+Element 504 inserted successfully.
+Element 993 inserted successfully.
+Element 1738 inserted successfully.
+Element 226 inserted successfully.
+Element 796 inserted successfully.
+Element 1734 inserted successfully.
+Element 1509 inserted successfully.
+Element 1774 inserted successfully.
+Element 1353 inserted successfully.
+Element 638 inserted successfully.
+Element 288 inserted successfully.
+Element 1832 inserted successfully.
+Element 1604 inserted successfully.
+Element 433 inserted successfully.
+Element 1258 inserted successfully.
+Element 1139 inserted successfully.
+Element 1349 inserted successfully.
+Element 441 inserted successfully.
+Element 422 inserted successfully.
+Element 498 inserted successfully.
+Element 80 inserted successfully.
+Element 1131 inserted successfully.
+Element 1377 inserted successfully.
+Element 1877 inserted successfully.
+Element 1567 inserted successfully.
+Element 1007 inserted successfully.
+Element 764 inserted successfully.
+Element 511 inserted successfully.
+Element 1782 inserted successfully.
+Element 1786 inserted successfully.
+Element 1294 inserted successfully.
+Element 693 inserted successfully.
+Element 181 inserted successfully.
+Element 1807 inserted successfully.
+Element 1169 inserted successfully.
+Element 1975 inserted successfully.
+Element 862 inserted successfully.
+Element 1507 inserted successfully.
+Element 1397 inserted successfully.
+Element 292 inserted successfully.
+Element 943 inserted successfully.
+Element 694 inserted successfully.
+Element 1581 inserted successfully.
+Element 156 inserted successfully.
+Element 855 inserted successfully.
+Element 1002 inserted successfully.
+Element 1755 inserted successfully.
+Element 1854 inserted successfully.
+Element 847 inserted successfully.
+Element 1596 inserted successfully.
+Element 1075 inserted successfully.
+Element 1494 inserted successfully.
+Element 1660 inserted successfully.
+Element 823 inserted successfully.
+Element 980 inserted successfully.
+Element 1373 inserted successfully.
+Element 771 inserted successfully.
+Element 266 inserted successfully.
+Element 1240 inserted successfully.
+Element 670 inserted successfully.
+Element 399 inserted successfully.
+Element 1412 inserted successfully.
+Element 984 inserted successfully.
+Element 1603 inserted successfully.
+Element 635 inserted successfully.
+Element 143 inserted successfully.
+Element 1116 inserted successfully.
+Element 333 inserted successfully.
+Element 804 inserted successfully.
+Element 664 inserted successfully.
+Element 1032 inserted successfully.
+Element 656 inserted successfully.
+Element 739 inserted successfully.
+Element 253 inserted successfully.
+Element 1860 inserted successfully.
+Element 1471 inserted successfully.
+Element 1184 inserted successfully.
+Element 1391 inserted successfully.
+Element 1958 inserted successfully.
+Element 121 inserted successfully.
+Element 1981 inserted successfully.
+Element 285 inserted successfully.
+Element 1903 inserted successfully.
+Element 154 inserted successfully.
+Element 1765 inserted successfully.
+Element 357 inserted successfully.
+Element 604 inserted successfully.
+Element 647 inserted successfully.
+Element 147 inserted successfully.
+Element 781 inserted successfully.
+Element 1058 inserted successfully.
+Element 445 inserted successfully.
+Element 459 inserted successfully.
+Element 291 inserted successfully.
+Element 1587 inserted successfully.
+Element 1341 inserted successfully.
+Element 1154 inserted successfully.
+Element 1493 inserted successfully.
+Element 778 inserted successfully.
+Element 449 inserted successfully.
+Element 1812 inserted successfully.
+Element 958 inserted successfully.
+Element 1928 inserted successfully.
+Element 1374 inserted successfully.
+Element 1376 inserted successfully.
+Element 1402 inserted successfully.
+Element 742 inserted successfully.
+Element 1143 inserted successfully.
+Element 895 inserted successfully.
+Element 653 inserted successfully.
+Element 938 inserted successfully.
+Element 201 inserted successfully.
+Element 443 inserted successfully.
+Element 552 inserted successfully.
+Element 992 inserted successfully.
+Element 864 inserted successfully.
+Element 1719 inserted successfully.
+Element 795 inserted successfully.
+Element 615 inserted successfully.
+Element 215 inserted successfully.
+Element 87 inserted successfully.
+Element 1358 inserted successfully.
+Element 1710 inserted successfully.
+Element 1700 inserted successfully.
+Element 1429 inserted successfully.
+Element 1163 inserted successfully.
+Element 1498 inserted successfully.
+Element 405 inserted successfully.
+Element 1939 inserted successfully.
+Element 1025 inserted successfully.
+Element 1357 inserted successfully.
+Element 971 found.
+Element 742 found.
+Element 1438 deleted successfully.
+Element 154 deleted successfully.
+Element 1703 found.
+Element 664 found.
+Element 1247 found.
+Element 1184 deleted successfully.
+Element 1787 inserted successfully.
+Element 441 deleted successfully.
+Element 425 found.
+Element 1002 deleted successfully.
+Element 1842 inserted successfully.
+Element 1593 deleted successfully.
+Element 1925 deleted successfully.
+Element 1096 not found.
+Element 656 deleted successfully.
+Element 589 deleted successfully.
+Element 570 inserted successfully.
+Element 1615 not found.
+Element 689 not found.
+Element 1925 inserted successfully.
+Element 936 deleted successfully.
+Element 771 found.
+Element 52 deleted successfully.
+Element 536 inserted successfully.
+Element 961 inserted successfully.
+Element 789 inserted successfully.
+Element 764 deleted successfully.
+Element 384 deleted successfully.
+Element 371 deleted successfully.
+Element 1765 deleted successfully.
+Element 1236 inserted successfully.
+Element 458 deleted successfully.
+Element 1256 inserted successfully.
+Element 1154 deleted successfully.
+Element 11 deleted successfully.
+Element 1227 inserted successfully.
+Element 1860 deleted successfully.
+Element 826 deleted successfully.
+Element 739 deleted successfully.
+Element 819 found.
+Element 885 inserted successfully.
+Element 1097 inserted successfully.
+Element 1072 deleted successfully.
+Element 1925 deleted successfully.
+Element 1551 deleted successfully.
+Element 1377 deleted successfully.
+Element 396 inserted successfully.
+Element 595 inserted successfully.
+Element 895 found.
+Element 132 deleted successfully.
+Element 1950 not found.
+Element 1202 deleted successfully.
+Element 1990 found.
+Element 1976 found.
+Element 1548 inserted successfully.
+Element 960 deleted successfully.
+Element 453 deleted successfully.
+Element 1494 deleted successfully.
+Element 404 not found.
+Element 1990 found.
+Element 1500 inserted successfully.
+Element 1163 deleted successfully.
+Element 886 not found.
+Element 1951 inserted successfully.
+Element 1970 inserted successfully.
+Element 1633 inserted successfully.
+Element 548 found.
+Element 225 inserted successfully.
+Element 145 inserted successfully.
+Element 847 deleted successfully.
+Element 432 deleted successfully.
+Element 285 deleted successfully.
+Element 1703 found.
+Element 1958 deleted successfully.
+Element 365 inserted successfully.
+Element 445 found.
+Element 133 not found.
+Element 438 inserted successfully.
+Element 1700 deleted successfully.
+Element 156 deleted successfully.
+Element 1357 deleted successfully.
+Element 1808 not found.
+Element 1238 deleted successfully.
+Element 1299 inserted successfully.
+Element 672 inserted successfully.
+Element 864 found.
+Element 802 not found.
+Element 883 inserted successfully.
+Element 1667 inserted successfully.
+Element 1886 deleted successfully.
+Element 570 found.
+Element 1007 found.
+Element 732 inserted successfully.
+Element 779 inserted successfully.
+Element 468 found.
+Element 491 inserted successfully.
+Element 1872 inserted successfully.
+Element 20 not found.
+Element 291 found.
+Element 1 deleted successfully.
+Element 1787 found.
+Element 1706 deleted successfully.
+Element 1879 deleted successfully.
+Element 288 found.
+Element 195 deleted successfully.
+Element 1246 deleted successfully.
+Element 1059 not found.
+Element 1493 deleted successfully.
+Element 1454 inserted successfully.
+Element 1928 found.
+Element 291 found.
+Element 181 deleted successfully.
+Element 1358 deleted successfully.
+Element 1939 deleted successfully.
+Element 1667 deleted successfully.
+Element 1719 deleted successfully.
+Element 478 not found.
+Element 1402 deleted successfully.
+Element 1227 deleted successfully.
+Element 1372 deleted successfully.
+Element 1150 not found.
+Element 1733 found.
+Element 1843 inserted successfully.
+Element 1561 inserted successfully.
+Element 1651 not found.
+Element 1891 inserted successfully.
+Element 740 found.
+Element 1464 inserted successfully.
+Element 1227 inserted successfully.
+Element 1651 not found.
+Element 72 not found.
+Element 333 deleted successfully.
+Element 1336 deleted successfully.
+Element 1861 deleted successfully.
+Element 751 deleted successfully.
+Element 1733 found.
+Element 35 deleted successfully.
+Element 1782 deleted successfully.
+Element 1585 not found.
+Element 161 deleted successfully.
+Element 778 found.
+Element 742 deleted successfully.
+Element 1498 found.
+Element 1504 inserted successfully.
+Element 232 found.
+Element 1206 not found.
+Element 421 deleted successfully.
+Element 1051 deleted successfully.
+Element 460 inserted successfully.
+Element 1669 found.
+Element 1928 deleted successfully.
+Element 577 inserted successfully.
+Element 855 deleted successfully.
+Element 1167 inserted successfully.
+Element 1877 found.
+Element 1806 inserted successfully.
+Element 1476 inserted successfully.
+Element 1787 deleted successfully.
+Element 694 deleted successfully.
+Element 1973 inserted successfully.
+Element 901 inserted successfully.
+Element 1903 deleted successfully.
+Element 181 inserted successfully.
+Element 250 inserted successfully.
+Element 1734 deleted successfully.
+Element 1574 not found.
+Element 226 deleted successfully.
+Element 1286 inserted successfully.
+Element 147 found.
+Element 128 not found.
+Element 1928 inserted successfully.
+Element 1435 not found.
+Element 1485 deleted successfully.
+Element 209 inserted successfully.
+Element 938 deleted successfully.
+Element 1409 inserted successfully.
+Element 1169 found.
+Element 1978 inserted successfully.
+Element 292 deleted successfully.
+Element 545 not found.
+Element 1247 found.
+Element 1234 not found.
+Element 485 deleted successfully.
+Element 1504 deleted successfully.
+Element 1628 inserted successfully.
+Element 1194 inserted successfully.
+Element 885 deleted successfully.
+Element 1403 not found.
+Element 253 deleted successfully.
+Element 438 found.
+Element 398 found.
+Element 48 found.
+Element 789 deleted successfully.
+Element 147 deleted successfully.
+Element 823 deleted successfully.
+Element 895 deleted successfully.
+Element 877 not found.
+Element 1 inserted successfully.
+Element 1430 not found.
+Element 1464 deleted successfully.
+Element 1973 found.
+Element 1635 deleted successfully.
+Element 1399 not found.
+Element 1266 deleted successfully.
+Element 1370 not found.
+Element 323 inserted successfully.
+Element 54 inserted successfully.
+Element 1076 inserted successfully.
+Element 1981 deleted successfully.
+Element 635 deleted successfully.
+Element 449 deleted successfully.
+Element 1328 not found.
+Element 1162 found.
+Element 181 found.
+Element 57 inserted successfully.
+Element 737 found.
+Element 1097 deleted successfully.
+Element 897 inserted successfully.
+Element 477 inserted successfully.
+Element 1561 deleted successfully.
+Element 1977 inserted successfully.
+Element 878 not found.
+Element 1297 inserted successfully.
+Element 190 not found.
+Element 933 inserted successfully.
+Element 1169 found.
+Element 1425 inserted successfully.
+Element 785 inserted successfully.
+Element 1802 inserted successfully.
+Element 621 found.
+Element 925 deleted successfully.
+Element 1124 deleted successfully.
+Element 732 deleted successfully.
+Element 905 inserted successfully.
+Element 1471 found.
+Element 1656 inserted successfully.
+Element 233 inserted successfully.
+Element 1703 found.
+Element 1346 inserted successfully.
+Element 1117 inserted successfully.
+Element 1075 deleted successfully.
+Element 288 deleted successfully.
+Element 1117 deleted successfully.
+Element 1832 found.
+Element 1456 inserted successfully.
+Element 1516 inserted successfully.
+Element 1173 inserted successfully.
+Element 1669 deleted successfully.
+Element 235 not found.
+Element 1409 found.
+Element 1841 inserted successfully.
+Element 670 deleted successfully.
+Element 819 deleted successfully.
+Element 131 deleted successfully.
+Element 0 inserted successfully.
+Element 621 deleted successfully.
+Element 1973 deleted successfully.
+Element 1387 inserted successfully.
+Element 1990 found.
+Element 901 found.
+Element 353 deleted successfully.
+Element 648 found.
+Element 1967 inserted successfully.
+Element 168 not found.
+Element 429 inserted successfully.
+Element 1015 inserted successfully.
+Element 1532 inserted successfully.
+Element 518 deleted successfully.
+Element 1708 inserted successfully.
+Element 121 deleted successfully.
+Element 31 deleted successfully.
+Element 1562 not found.
+Element 1685 not found.
+Element 1857 inserted successfully.
+Element 771 found.
+Element 1893 not found.
+Element 1767 deleted successfully.
+Element 1194 found.
+Element 1454 deleted successfully.
+Element 396 deleted successfully.
+Element 1363 found.
+Element 150 inserted successfully.
+Element 1774 deleted successfully.
+Element 1886 not found.
+Element 1733 deleted successfully.
+Element 334 inserted successfully.
+Element 1145 inserted successfully.
+Element 577 found.
+Element 924 not found.
+Element 907 inserted successfully.
+Element 839 inserted successfully.
+Element 1139 found.
+Element 578 inserted successfully.
+Element 266 deleted successfully.
+Element 270 not found.
+Element 381 deleted successfully.
+Element 215 found.
+Element 1928 found.
+Element 1740 found.
+Element 1376 deleted successfully.
+Element 1812 deleted successfully.
+Element 1471 deleted successfully.
+Element 773 inserted successfully.
+Element 398 deleted successfully.
+Element 1755 deleted successfully.
+Element 1604 deleted successfully.
+Element 1476 deleted successfully.
+Element 1581 deleted successfully.
+Element 468 found.
+Element 1960 inserted successfully.
+Element 1533 inserted successfully.
+Element 1083 not found.
+Element 1346 deleted successfully.
+Element 1351 not found.
+Element 308 deleted successfully.
+Element 1710 found.
+Element 1116 found.
+Element 637 inserted successfully.
+Element 1325 not found.
+Element 609 inserted successfully.
+Element 1468 deleted successfully.
+Element 1007 deleted successfully.
+Element 1978 found.
+Element 595 deleted successfully.
+Element 1200 deleted successfully.
+Element 473 not found.
+Element 1287 inserted successfully.
+Element 1408 deleted successfully.
+Element 1373 found.
+Element 1372 inserted successfully.
+Element 448 not found.
+Element 474 not found.
+Element 1015 deleted successfully.
+Element 1194 deleted successfully.
+Element 291 found.
+Element 310 not found.
+Element 784 not found.
+Element 1573 inserted successfully.
+Element 1676 inserted successfully.
+Element 729 not found.
+Element 1826 inserted successfully.
+Element 1967 found.
+Element 958 deleted successfully.
+Element 63 inserted successfully.
+Element 508 inserted successfully.
+Element 664 deleted successfully.
+Element 961 deleted successfully.
+Element 1374 found.
+Element 521 not found.
+Element 1653 not found.
+Element 1807 deleted successfully.
+Element 1330 inserted successfully.
+Element 1061 inserted successfully.
+Element 980 found.
+Element 1807 not found.
+Element 738 inserted successfully.
+Element 329 not found.
+Element 703 found.
+Element 825 inserted successfully.
+Element 1721 inserted successfully.
+Element 644 inserted successfully.
+Element 892 inserted successfully.
+Element 1603 deleted successfully.
+Element 1976 deleted successfully.
+Element 907 found.
+Element 1303 not found.
+Element 1349 deleted successfully.
+Element 778 deleted successfully.
+Element 1710 found.
+Element 1687 deleted successfully.
+Element 1786 deleted successfully.
+Element 365 found.
+Element 1275 not found.
+Element 1168 found.
+Element 1516 found.
+Element 1584 inserted successfully.
+Element 1708 deleted successfully.
+Element 1885 not found.
+Element 716 inserted successfully.
+Element 1396 found.
+Element 725 inserted successfully.
+Element 1894 not found.
+Element 962 inserted successfully.
+Element 1854 deleted successfully.
+Element 940 inserted successfully.
+Element 719 inserted successfully.
+Element 985 inserted successfully.
+Element 1842 deleted successfully.
+Element 103 inserted successfully.
+Element 1442 inserted successfully.
+Element 1729 inserted successfully.
+Element 755 inserted successfully.
+Element 1396 deleted successfully.
+Element 673 deleted successfully.
+Element 277 inserted successfully.
+Element 1702 inserted successfully.
+Element 1703 deleted successfully.
+Element 59 deleted successfully.
+Element 455 deleted successfully.
+Element 1098 inserted successfully.
+Element 1645 inserted successfully.
+Element 447 inserted successfully.
+Element 892 deleted successfully.
+Element 769 inserted successfully.
+Element 796 found.
+Element 1470 found.
+Element 943 deleted successfully.
+Element 79 deleted successfully.
+Element 1593 inserted successfully.
+Element 628 inserted successfully.
+Element 1702 deleted successfully.
+Element 854 inserted successfully.
+Element 812 not found.
+Element 1777 not found.
+Element 585 not found.
+Element 1710 found.
+Element 121 not found.
+Element 1326 inserted successfully.
+Element 1846 inserted successfully.
+Element 89 not found.
+Element 1909 inserted successfully.
+Element 1062 not found.
+Element 1677 inserted successfully.
+Element 1261 inserted successfully.
+Element 1494 inserted successfully.
+Element 1297 deleted successfully.
+Element 1467 not found.
+Element 1507 deleted successfully.
+Element 1370 not found.
+Element 1066 inserted successfully.
+Element 1938 deleted successfully.
+Element 1471 inserted successfully.
+Element 552 deleted successfully.
+Element 1131 deleted successfully.
+Element 1943 inserted successfully.
+Element 1031 inserted successfully.
+Element 1859 inserted successfully.
+Element 905 deleted successfully.
+Element 1335 inserted successfully.
+Element 1593 found.
+Element 277 deleted successfully.
+Element 577 deleted successfully.
+Element 910 inserted successfully.
+Element 658 inserted successfully.
+Element 1498 deleted successfully.
+Element 897 deleted successfully.
+Element 584 inserted successfully.
+Element 973 inserted successfully.
+Element 583 not found.
+Element 739 inserted successfully.
+Element 570 found.
+Element 491 deleted successfully.
+Element 1891 found.
+Element 131 inserted successfully.
+Element 565 not found.
+Element 1327 not found.
+Element 1717 not found.
+Element 1054 inserted successfully.
+Element 499 inserted successfully.
+Element 959 found.
+Element 1139 found.
+Element 1751 inserted successfully.
+Element 941 not found.
+Element 1990 deleted successfully.
+Element 1353 deleted successfully.
+Element 1586 deleted successfully.
+Element 1928 deleted successfully.
+Element 1341 found.
+Element 1162 found.
+Element 1398 inserted successfully.
+Element 712 not found.
+Element 1391 found.
+Element 1801 inserted successfully.
+Element 1953 not found.
+Element 1061 found.
+Element 1729 found.
+Element 1405 inserted successfully.
+Element 1533 found.
+Element 1208 deleted successfully.
+Element 2 not found.
+Element 1987 inserted successfully.
+Element 250 found.
+Element 1391 deleted successfully.
+Element 477 deleted successfully.
+Element 365 deleted successfully.
+Element 186 inserted successfully.
+Element 182 inserted successfully.
+Element 578 deleted successfully.
+Element 245 inserted successfully.
+Element 825 deleted successfully.
+Element 40 not found.
+Element 803 inserted successfully.
+Element 567 inserted successfully.
+Element 443 found.
+Element 1213 inserted successfully.
+Element 1594 found.
+Element 1164 inserted successfully.
+Element 1294 deleted successfully.
+Element 399 found.
+Element 1165 not found.
+Element 306 inserted successfully.
+Element 323 found.
+Element 641 inserted successfully.
+Element 1509 deleted successfully.
+Element 755 found.
+Element 74 inserted successfully.
+Element 1326 found.
+Element 1066 found.
+Element 1750 not found.
+Element 1721 deleted successfully.
+Element 1367 not found.
+Element 1304 deleted successfully.
+Element 961 not found.
+Element 703 found.
+Element 1332 not found.
+Element 919 inserted successfully.
+Element 647 deleted successfully.
+Element 1168 deleted successfully.
+Element 1628 found.
+Element 1656 found.
+Element 358 inserted successfully.
+Element 1573 deleted successfully.
+Element 429 deleted successfully.
+Element 1697 inserted successfully.
+Element 1891 deleted successfully.
+Element 864 deleted successfully.
+Element 971 deleted successfully.
+Element 374 found.
+Element 569 not found.
+Element 1209 inserted successfully.
+Element 422 deleted successfully.
+Element 1749 not found.
+Element 294 inserted successfully.
+Element 1129 deleted successfully.
+Element 1339 not found.
+Element 411 not found.
+Element 719 found.
+Element 347 inserted successfully.
+Element 1332 not found.
+Element 1201 inserted successfully.
+Element 980 deleted successfully.
+Element 329 inserted successfully.
+Element 1448 not found.
+Element 48 deleted successfully.
+Element 1258 deleted successfully.
+Element 1085 deleted successfully.
+Element 1341 found.
+Element 1335 deleted successfully.
+Element 570 deleted successfully.
+Element 445 found.
+Element 502 inserted successfully.
+Element 1901 inserted successfully.
+Element 1994 deleted successfully.
+Element 454 deleted successfully.
+Element 1344 inserted successfully.
+Element 131 deleted successfully.
+Element 939 inserted successfully.
+Element 1722 not found.
+Element 1697 deleted successfully.
+Element 556 inserted successfully.
+Element 1031 deleted successfully.
+Element 374 deleted successfully.
+Element 591 inserted successfully.
+Element 1387 found.
+Element 220 not found.
+Element 180 inserted successfully.
+Element 1593 deleted successfully.
+Element 1397 deleted successfully.
+Element 1429 deleted successfully.
+Element 316 not found.
+Element 1145 found.
+Element 283 inserted successfully.
+Element 1893 not found.
+Element 1363 found.
+Element 1372 found.
+Element 1105 inserted successfully.
+Element 996 not found.
+Element 749 inserted successfully.
+Element 1723 not found.
+Element 1442 deleted successfully.
+Element 843 inserted successfully.
+Element 843 deleted successfully.
+Element 1495 inserted successfully.
+Element 763 inserted successfully.
+Element 1923 inserted successfully.
+Element 784 not found.
+Element 1645 deleted successfully.
+Element 1672 inserted successfully.
+Element 1341 deleted successfully.
+Element 1898 not found.
+Element 1164 found.
+Element 1793 inserted successfully.
+Element 637 deleted successfully.
+Element 1909 found.
+Element 1164 found.
+Element 649 inserted successfully.
+Element 405 deleted successfully.
+Element 498 found.
+Element 425 found.
+Element 335 not found.
+Element 1546 inserted successfully.
+Element 190 inserted successfully.
+Element 1859 deleted successfully.
+Element 1307 inserted successfully.
+Element 1579 inserted successfully.
+Element 343 not found.
+Element 672 found.
+Element 84 not found.
+Element 73 inserted successfully.
+Element 854 deleted successfully.
+Element 154 not found.
+Element 882 inserted successfully.
+Element 405 inserted successfully.
+Element 218 inserted successfully.
+Element 367 deleted successfully.
+Element 416 inserted successfully.
+Element 1991 deleted successfully.
+Element 1994 inserted successfully.
+Element 1226 not found.
+Element 1676 found.
+Element 245 deleted successfully.
+Element 1398 deleted successfully.
+Element 1456 deleted successfully.
+Element 548 deleted successfully.
+Element 1048 inserted successfully.
+Element 638 found.
+Element 414 not found.
+Element 314 not found.
+Element 1964 not found.
+Element 309 not found.
+Element 1740 found.
+Element 511 deleted successfully.
+Element 1022 not found.
+Element 1951 deleted successfully.
+Element 901 deleted successfully.
+Element 939 found.
+Element 1804 inserted successfully.
+Element 1487 inserted successfully.
+Element 445 deleted successfully.
+Element 1663 inserted successfully.
+Element 769 found.
+Element 60 inserted successfully.
+Element 773 deleted successfully.
+Element 1810 not found.
+Element 1915 inserted successfully.
+Element 808 inserted successfully.
+Element 1207 deleted successfully.
+Element 771 deleted successfully.
+Element 7 not found.
+Element 1948 inserted successfully.
+Element 1247 deleted successfully.
+Element 850 inserted successfully.
+Element 1633 deleted successfully.
+Element 302 inserted successfully.
+Element 833 inserted successfully.
+Element 1704 not found.
+Element 1318 inserted successfully.
+Element 1495 deleted successfully.
+Element 1145 deleted successfully.
+Element 1046 inserted successfully.
+Element 511 inserted successfully.
+Element 1326 deleted successfully.
+Element 1220 not found.
+Element 933 deleted successfully.
+Element 993 deleted successfully.
+Element 890 not found.
+Element 405 deleted successfully.
+Element 590 not found.
+Element 1126 inserted successfully.
+Element 361 not found.
+Element 177 inserted successfully.
+Element 907 deleted successfully.
+Element 746 found.
+Element 250 deleted successfully.
+Element 546 found.
+Element 768 inserted successfully.
+Element 146 found.
+Element 1479 not found.
+Element 745 not found.
+Element 495 inserted successfully.
+Element 46 inserted successfully.
+Element 992 found.
+Element 768 deleted successfully.
+Element 1138 not found.
+Element 983 inserted successfully.
+Element 1427 inserted successfully.
+Element 1056 inserted successfully.
+Element 1660 deleted successfully.
+Element 1173 deleted successfully.
+Element 146 found.
+Element 702 inserted successfully.
+Element 218 deleted successfully.
+Element 1318 deleted successfully.
+Element 1414 inserted successfully.
+Element 948 inserted successfully.
+Element 1578 inserted successfully.
+Element 1470 deleted successfully.
+Element 1363 deleted successfully.
+Element 1025 found.
+Element 1509 not found.
+Element 1967 deleted successfully.
+Element 878 not found.
+Element 1880 not found.
+Element 1474 inserted successfully.
+Element 1546 deleted successfully.
+Element 532 inserted successfully.
+Element 1690 not found.
+Element 1576 inserted successfully.
+Element 658 found.
+Element 771 inserted successfully.
+Element 769 found.
+Element 1145 not found.
+Element 1379 not found.
+Element 153 deleted successfully.
+Element 887 inserted successfully.
+Element 701 inserted successfully.
+Element 1669 inserted successfully.
+Element 1474 deleted successfully.
+Element 1809 inserted successfully.
+Element 1515 inserted successfully.
+Element 1843 deleted successfully.
+Element 482 not found.
+Element 1275 inserted successfully.
+Element 1334 not found.
+Element 1144 inserted successfully.
+Element 1054 found.
+Element 329 deleted successfully.
+Element 211 deleted successfully.
+Element 425 deleted successfully.
+Element 1685 inserted successfully.
+Element 702 deleted successfully.
+Element 1374 deleted successfully.
+Element 71 inserted successfully.
+Element 63 found.
+Element 983 deleted successfully.
+Element 71 found.
+Element 603 inserted successfully.
+Element 1279 found.
+Element 1134 inserted successfully.
+Element 453 inserted successfully.
+Element 443 found.
+Element 5 inserted successfully.
+Element 1041 inserted successfully.
+Element 1915 found.
+Element 443 found.
+Element 1381 inserted successfully.
+Element 1169 deleted successfully.
+Element 1663 found.
+Element 1538 inserted successfully.
+Element 1125 not found.
+Element 358 found.
+Element 1223 not found.
+Element 833 deleted successfully.
+Element 647 inserted successfully.
+Element 1048 found.
+Element 862 deleted successfully.
+Element 1240 deleted successfully.
+Element 1610 inserted successfully.
+Element 1443 inserted successfully.
+Element 1428 not found.
+Element 1443 deleted successfully.
+Element 370 not found.
+Element 725 found.
+Element 1025 found.
+Element 212 inserted successfully.
+Element 1425 deleted successfully.
+Element 1594 deleted successfully.
+Element 188 deleted successfully.
+Element 1669 found.
+Element 808 found.
+Element 895 inserted successfully.
+Element 1555 found.
+Element 1223 not found.
+Element 358 deleted successfully.
+Element 1245 not found.
+Element 1880 inserted successfully.
+Element 58 inserted successfully.
+Element 1756 inserted successfully.
+Element 985 found.
+Element 1313 found.
+Element 1598 inserted successfully.
+Element 1984 inserted successfully.
+Element 1246 not found.
+Element 1414 deleted successfully.
+Element 719 found.
+Element 1548 deleted successfully.
+Element 443 found.
+Element 1948 found.
+Element 408 not found.
+Element 1529 inserted successfully.
+Element 600 not found.
+Element 1116 found.
+Element 212 deleted successfully.
+Element 1533 found.
+Element 1806 deleted successfully.
+Element 283 deleted successfully.
+Element 658 deleted successfully.
+Element 1915 deleted successfully.
+Element 1857 deleted successfully.
+Element 887 found.
+Element 1189 inserted successfully.
+Element 1952 inserted successfully.
+Element 578 inserted successfully.
+Element 1597 inserted successfully.
+Element 416 deleted successfully.
+Element 1056 deleted successfully.
+Element 1887 inserted successfully.
+Element 737 found.
+Element 1701 not found.
+Element 181 deleted successfully.
+Element 808 found.
+Element 310 not found.
+Element 30 inserted successfully.
+Element 432 inserted successfully.
+Element 1048 deleted successfully.
+Element 701 found.
+Element 1145 inserted successfully.
+Element 1672 deleted successfully.
+Element 1405 deleted successfully.
+Element 1394 inserted successfully.
+Element 962 deleted successfully.
+Element 314 inserted successfully.
+Element 107 inserted successfully.
+Element 653 found.
+Element 275 inserted successfully.
+Element 1177 not found.
+Element 887 deleted successfully.
+Element 30 deleted successfully.
+Element 1313 found.
+Element 1123 not found.
+Element 26 inserted successfully.
+Element 432 found.
+Element 1610 found.
+Element 1032 deleted successfully.
+Element 1603 inserted successfully.
+Element 1648 inserted successfully.
+Element 514 inserted successfully.
+Element 302 deleted successfully.
+Element 1409 deleted successfully.
+Element 1722 inserted successfully.
+Element 713 deleted successfully.
+Element 1583 inserted successfully.
+Element 1877 found.
+Element 357 deleted successfully.
+Element 362 inserted successfully.
+Element 1766 inserted successfully.
+Element 1967 inserted successfully.
+Element 1948 found.
+Element 184 not found.
+Element 356 inserted successfully.
+Element 1201 found.
+Element 225 deleted successfully.
+Element 1584 deleted successfully.
+Element 974 inserted successfully.
+Element 1874 not found.
+Element 180 deleted successfully.
+Element 73 found.
+Element 883 deleted successfully.
+Element 1677 deleted successfully.
+Element 1579 found.
+Element 349 not found.
+Element 924 inserted successfully.
+Element 1126 found.
+Element 959 found.
+Element 1041 deleted successfully.
+Element 1527 inserted successfully.
+Element 460 deleted successfully.
+Element 306 deleted successfully.
+Element 910 deleted successfully.
+Element 396 inserted successfully.
+Element 1029 found.
+Element 1307 deleted successfully.
+Element 139 inserted successfully.
+Element 136 inserted successfully.
+Element 1981 not found.
+Element 1010 not found.
+Element 405 inserted successfully.
+Element 1427 deleted successfully.
+Element 1080 inserted successfully.
+Element 1462 inserted successfully.
+Element 500 not found.
+Element 628 found.
+Element 609 found.
+Element 1558 deleted successfully.
+Element 612 inserted successfully.
+Element 1648 deleted successfully.
+Element 1451 found.
+Element 1517 inserted successfully.
+Element 1597 deleted successfully.
+Element 1080 found.
+Element 1145 deleted successfully.
+Element 954 inserted successfully.
+Element 1334 inserted successfully.
+Element 716 deleted successfully.
+Element 1120 inserted successfully.
+Element 1334 deleted successfully.
+Element 238 inserted successfully.
+Element 362 deleted successfully.
+Element 808 found.
+Element 961 inserted successfully.
+Element 450 inserted successfully.
+Element 1236 found.
+Element 815 inserted successfully.
+Element 1284 inserted successfully.
+Element 1213 found.
+Element 52 inserted successfully.
+Element 1578 deleted successfully.
+Element 1126 deleted successfully.
+Element 1164 found.
+Element 1801 deleted successfully.
+Element 657 inserted successfully.
+Element 567 found.
+Element 915 inserted successfully.
+Element 231 inserted successfully.
+Element 389 inserted successfully.
+Element 1460 not found.
+Element 1722 found.
+Element 1050 inserted successfully.
+Element 1050 found.
+Element 895 deleted successfully.
+Element 701 deleted successfully.
+Element 739 deleted successfully.
+Element 1527 found.
+Element 1971 deleted successfully.
+Element 1291 inserted successfully.
+Element 1610 deleted successfully.
+Element 1533 deleted successfully.
+Element 1809 deleted successfully.
+Element 443 found.
+Element 502 deleted successfully.
+Element 1139 found.
+Element 1477 inserted successfully.
+Element 827 inserted successfully.
+Element 883 inserted successfully.
+Element 1105 deleted successfully.
+Element 243 inserted successfully.
+Element 926 inserted successfully.
+Element 1412 found.
+Element 1530 inserted successfully.
+Element 985 deleted successfully.
+Element 781 deleted successfully.
+Element 1134 found.
+Element 270 inserted successfully.
+Element 495 found.
+Element 1313 deleted successfully.
+Element 1211 not found.
+Element 817 inserted successfully.
+Element 517 inserted successfully.
+Element 646 inserted successfully.
+Element 438 found.
+Element 433 deleted successfully.
+Element 1463 inserted successfully.
+Element 1587 found.
+Element 997 inserted successfully.
+Element 1855 inserted successfully.
+Element 839 found.
+Element 1464 inserted successfully.
+Element 1451 deleted successfully.
+Element 1994 deleted successfully.
+Element 1129 inserted successfully.
+Element 1286 found.
+Element 74 deleted successfully.
+Element 1299 deleted successfully.
+Element 1960 found.
+Element 1058 deleted successfully.
+Element 470 inserted successfully.
+Element 164 inserted successfully.
+Element 939 deleted successfully.
+Element 80 deleted successfully.
+Element 145 found.
+Element 1487 found.
+Element 1060 inserted successfully.
+Element 1874 not found.
+Element 222 inserted successfully.
+Element 653 deleted successfully.
+Element 1439 not found.
+Element 1471 deleted successfully.
+Element 1142 inserted successfully.
+Element 16 not found.
+Element 1425 not found.
+Element 1113 not found.
+Element 1054 found.
+Element 107 found.
+Element 1444 not found.
+Element 352 deleted successfully.
+Element 668 not found.
+Element 1372 found.
+Element 908 inserted successfully.
+Element 1381 deleted successfully.
+Element 1654 inserted successfully.
+Element 1487 deleted successfully.
+Element 1394 deleted successfully.
+Element 1517 deleted successfully.
+Element 1201 found.
+Element 69 inserted successfully.
+Element 46 deleted successfully.
+Element 827 deleted successfully.
+Element 94 inserted successfully.
+Is a treap

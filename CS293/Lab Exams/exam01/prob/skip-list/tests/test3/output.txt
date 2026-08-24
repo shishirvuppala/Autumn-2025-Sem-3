@@ -1,0 +1,12 @@
+Element 10 not found.
+Element 12 not found.
+Element 12 inserted successfully.
+Element 12 found.
+Element 12 deleted successfully.
+Element 12 inserted successfully.
+Element 13 not found.
+Element 12 deleted successfully.
+Element 11 not found.
+Element 10 inserted successfully.
+Element 10 already exists.
+Number of accesses of Node data: 13

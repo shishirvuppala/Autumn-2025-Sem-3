@@ -1,0 +1,13 @@
+New Treap created. ID: 0
+Element 7 inserted successfully.
+Treap Display:
+(7,7)
+Element 7 found.
+Element 13 not found.
+Element 7 found.
+Element 1 not found.
+Element 1 not found.
+Element 7 deleted successfully.
+Is a treap
+Treap Display:
+Tree is empty.

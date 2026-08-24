@@ -1,0 +1,126 @@
+New Treap created. ID: 0
+Element 78 inserted successfully.
+Element 19 inserted successfully.
+Element 10 inserted successfully.
+Element 34 inserted successfully.
+Element 130 inserted successfully.
+Element 28 inserted successfully.
+Element 123 inserted successfully.
+Element 192 inserted successfully.
+Element 144 inserted successfully.
+Element 120 inserted successfully.
+Element 100 inserted successfully.
+Element 162 inserted successfully.
+Element 177 inserted successfully.
+Element 143 inserted successfully.
+Element 67 inserted successfully.
+Element 155 inserted successfully.
+Element 1 inserted successfully.
+Element 147 inserted successfully.
+Element 72 inserted successfully.
+Element 131 inserted successfully.
+Element 2 inserted successfully.
+Element 18 inserted successfully.
+Element 127 inserted successfully.
+Element 58 inserted successfully.
+Element 65 inserted successfully.
+Element 113 inserted successfully.
+Element 134 inserted successfully.
+Element 88 inserted successfully.
+Treap Display:
+(123,189)
+├──L(88,179)
+│   ├──L(18,177)
+│   │   ├──L(10,174)
+│   │   │   ├──L(1,159)
+│   │   │   │   └──R(2,33)
+│   │   └──R(34,166)
+│   │       ├──L(19,76)
+│   │       │   └──R(28,44)
+│   │       └──R(67,163)
+│   │           ├──L(58,118)
+│   │           │   └──R(65,66)
+│   │           └──R(72,82)
+│   │               └──R(78,38)
+│   └──R(120,133)
+│       ├──L(113,100)
+│       │   ├──L(100,34)
+└──R(143,134)
+    ├──L(131,103)
+    │   ├──L(127,80)
+    │   │   └──R(130,40)
+    │   └──R(134,72)
+    └──R(192,109)
+        ├──L(147,92)
+        │   ├──L(144,67)
+        │   └──R(162,63)
+        │       ├──L(155,62)
+        │       └──R(177,49)
+New Treap created. ID: 1
+Element 195 inserted successfully.
+Element 96 inserted successfully.
+Element 161 inserted successfully.
+Element 77 inserted successfully.
+Element 0 inserted successfully.
+Element 178 inserted successfully.
+Element 50 inserted successfully.
+Element 56 inserted successfully.
+Element 73 inserted successfully.
+Element 61 inserted successfully.
+Element 124 inserted successfully.
+Element 46 inserted successfully.
+Element 82 inserted successfully.
+Element 4 inserted successfully.
+Element 94 inserted successfully.
+Element 36 inserted successfully.
+Element 138 inserted successfully.
+Element 12 inserted successfully.
+Element 148 inserted successfully.
+Element 32 inserted successfully.
+Element 52 inserted successfully.
+Element 30 inserted successfully.
+Element 167 inserted successfully.
+Element 91 inserted successfully.
+Element 37 inserted successfully.
+Element 181 inserted successfully.
+Element 85 inserted successfully.
+Element 116 inserted successfully.
+Element 185 inserted successfully.
+Element 196 inserted successfully.
+Element 186 inserted successfully.
+New Treap created. ID: 2
+Element 106 inserted successfully.
+Element 64 inserted successfully.
+Element 142 inserted successfully.
+Element 140 inserted successfully.
+Element 89 inserted successfully.
+Element 168 inserted successfully.
+Element 3 inserted successfully.
+Element 8 inserted successfully.
+Element 35 inserted successfully.
+Element 165 inserted successfully.
+Element 79 inserted successfully.
+Element 118 inserted successfully.
+Element 74 inserted successfully.
+Element 71 inserted successfully.
+Element 153 inserted successfully.
+Element 145 inserted successfully.
+Element 102 inserted successfully.
+Element 59 inserted successfully.
+Element 49 inserted successfully.
+Element 80 inserted successfully.
+Element 41 inserted successfully.
+Element 11 inserted successfully.
+Element 31 inserted successfully.
+Element 9 inserted successfully.
+Element 26 inserted successfully.
+Element 5 inserted successfully.
+Element 75 inserted successfully.
+Element 62 inserted successfully.
+Element 76 inserted successfully.
+Element 159 inserted successfully.
+Element 66 inserted successfully.
+Element 175 inserted successfully.
+Element 87 inserted successfully.
+All treaps united successfully. New Treap ID: 0
+Is a treap

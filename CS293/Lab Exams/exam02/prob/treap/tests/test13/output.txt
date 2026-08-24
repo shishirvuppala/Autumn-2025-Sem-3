@@ -1,0 +1,20 @@
+New Treap created. ID: 0
+build_sorted gave a valid Treap
+Element 42 deleted successfully.
+Element 6 inserted successfully.
+Element 53 deleted successfully.
+Element 49 found.
+Element 19 inserted successfully.
+Element 51 deleted successfully.
+Element 37 deleted successfully.
+Element 44 deleted successfully.
+Element 40 deleted successfully.
+Element 49 found.
+Is a treap
+Treap Display:
+(52,112)
+├──L(49,107)
+│   ├──L(46,106)
+│   │   ├──L(34,94)
+│   │   │   ├──L(6,19)
+│   │   │   │   └──R(19,11)

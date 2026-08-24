@@ -1,0 +1,99 @@
+New Treap created. ID: 0
+Element 82 inserted successfully.
+Element 77 inserted successfully.
+Element 93 inserted successfully.
+Element 89 inserted successfully.
+Treap Display:
+(82,99)
+├──L(77,67)
+└──R(89,97)
+    └──R(93,63)
+New Treap created. ID: 1
+Element 63 inserted successfully.
+Element 64 inserted successfully.
+Element 87 inserted successfully.
+Element 54 inserted successfully.
+Treap Display:
+(64,82)
+├──L(54,76)
+│   └──R(63,52)
+└──R(87,29)
+New Treap created. ID: 2
+Element 20 inserted successfully.
+Element 17 inserted successfully.
+Element 22 inserted successfully.
+Element 40 inserted successfully.
+Element 98 inserted successfully.
+Treap Display:
+(22,83)
+├──L(17,44)
+│   └──R(20,34)
+└──R(40,60)
+    └──R(98,43)
+New Treap created. ID: 3
+Element 66 inserted successfully.
+Element 75 inserted successfully.
+Element 11 inserted successfully.
+Treap Display:
+(11,70)
+└──R(66,54)
+    └──R(75,32)
+New Treap created. ID: 4
+Element 59 inserted successfully.
+Element 18 inserted successfully.
+Element 96 inserted successfully.
+Element 49 inserted successfully.
+Treap Display:
+(96,92)
+├──L(49,90)
+│   ├──L(18,6)
+│   └──R(59,22)
+New Treap created. ID: 5
+Element 73 inserted successfully.
+Element 67 inserted successfully.
+Element 69 inserted successfully.
+Element 86 inserted successfully.
+Element 3 inserted successfully.
+Element 28 inserted successfully.
+Element 15 inserted successfully.
+Element 7 inserted successfully.
+Treap Display:
+(69,74)
+├──L(67,65)
+│   ├──L(3,48)
+│   │   └──R(7,47)
+│   │       └──R(15,35)
+│   │           └──R(28,27)
+└──R(86,30)
+    ├──L(73,1)
+All treaps united successfully. New Treap ID: 0
+Is a treap
+Treap Display:
+(82,99)
+├──L(49,90)
+│   ├──L(22,83)
+│   │   ├──L(11,70)
+│   │   │   ├──L(3,48)
+│   │   │   │   └──R(7,47)
+│   │   │   └──R(17,44)
+│   │   │       ├──L(15,35)
+│   │   │       └──R(20,34)
+│   │   │           ├──L(18,6)
+│   │   └──R(40,60)
+│   │       ├──L(28,27)
+│   └──R(64,82)
+│       ├──L(54,76)
+│       │   └──R(63,52)
+│       │       ├──L(59,22)
+│       └──R(69,74)
+│           ├──L(67,65)
+│           │   ├──L(66,54)
+│           └──R(77,67)
+│               ├──L(75,32)
+│               │   ├──L(73,1)
+└──R(89,97)
+    ├──L(86,30)
+    │   └──R(87,29)
+    └──R(96,92)
+        ├──L(93,63)
+        └──R(98,43)

@@ -1,0 +1,6 @@
+4
+ab
+abc
+d
+c
+abcdeabc

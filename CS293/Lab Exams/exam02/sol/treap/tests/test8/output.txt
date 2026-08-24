@@ -1,0 +1,92 @@
+New Treap created. ID: 0
+Element 140 inserted successfully.
+Element 5 inserted successfully.
+Treap Display:
+(140,123)
+├──L(5,6)
+New Treap created. ID: 1
+Element 122 inserted successfully.
+Element 1 inserted successfully.
+Element 86 inserted successfully.
+Element 38 inserted successfully.
+Treap Display:
+(122,193)
+├──L(86,98)
+│   ├──L(1,83)
+│   │   └──R(38,8)
+New Treap created. ID: 2
+Element 64 inserted successfully.
+Element 9 inserted successfully.
+Element 192 inserted successfully.
+Element 41 inserted successfully.
+Element 40 inserted successfully.
+Element 45 inserted successfully.
+Element 63 inserted successfully.
+Element 184 inserted successfully.
+Element 27 inserted successfully.
+Element 159 inserted successfully.
+Element 19 inserted successfully.
+Element 4 inserted successfully.
+Element 31 inserted successfully.
+Element 97 inserted successfully.
+Element 199 inserted successfully.
+Element 14 inserted successfully.
+Element 130 inserted successfully.
+Treap Display:
+(45,163)
+├──L(19,140)
+│   ├──L(14,27)
+│   │   ├──L(4,26)
+│   │   │   └──R(9,23)
+│   └──R(27,139)
+│       └──R(41,80)
+│           ├──L(31,77)
+│           │   └──R(40,70)
+└──R(64,131)
+    ├──L(63,60)
+    └──R(130,129)
+        ├──L(97,106)
+        └──R(159,127)
+            └──R(184,99)
+                └──R(192,82)
+                    └──R(199,43)
+New Treap created. ID: 3
+Element 53 inserted successfully.
+Element 141 inserted successfully.
+Element 10 inserted successfully.
+Element 102 inserted successfully.
+Element 174 inserted successfully.
+Element 82 inserted successfully.
+Element 18 inserted successfully.
+Element 69 inserted successfully.
+Element 142 inserted successfully.
+Element 87 inserted successfully.
+Element 11 inserted successfully.
+Treap Display:
+(10,166)
+└──R(174,161)
+    ├──L(82,152)
+    │   ├──L(69,148)
+    │   │   ├──L(53,88)
+    │   │   │   ├──L(11,87)
+    │   │   │   │   └──R(18,2)
+    │   └──R(142,93)
+    │       ├──L(87,91)
+    │       │   └──R(141,89)
+    │       │       ├──L(102,56)
+New Treap created. ID: 4
+Element 48 inserted successfully.
+Element 155 inserted successfully.
+Element 124 inserted successfully.
+Element 119 inserted successfully.
+Element 134 inserted successfully.
+Element 172 inserted successfully.
+Element 50 inserted successfully.
+Element 177 inserted successfully.
+Element 29 inserted successfully.
+Element 123 inserted successfully.
+Element 32 inserted successfully.
+Element 158 inserted successfully.
+Element 36 inserted successfully.
+All treaps united successfully. New Treap ID: 0
+Is a treap

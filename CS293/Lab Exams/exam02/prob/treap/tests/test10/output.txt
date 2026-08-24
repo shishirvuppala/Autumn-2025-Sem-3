@@ -1,0 +1,115 @@
+New Treap created. ID: 0
+Element 12 inserted successfully.
+Element 63 inserted successfully.
+Element 46 inserted successfully.
+Element 68 inserted successfully.
+Element 37 inserted successfully.
+Element 75 inserted successfully.
+Element 24 inserted successfully.
+Treap Display:
+(75,78)
+├──L(68,77)
+│   ├──L(24,55)
+│   │   ├──L(12,20)
+│   │   └──R(63,33)
+│   │       ├──L(37,21)
+│   │       │   └──R(46,6)
+New Treap created. ID: 1
+Element 88 inserted successfully.
+Element 77 inserted successfully.
+Element 85 inserted successfully.
+Element 97 inserted successfully.
+Element 31 inserted successfully.
+Element 32 inserted successfully.
+Treap Display:
+(97,75)
+├──L(85,74)
+│   ├──L(31,51)
+│   │   └──R(77,48)
+│   │       ├──L(32,18)
+│   └──R(88,53)
+New Treap created. ID: 2
+Element 86 inserted successfully.
+Element 14 inserted successfully.
+Element 15 inserted successfully.
+Element 35 inserted successfully.
+Element 81 inserted successfully.
+Element 45 inserted successfully.
+Element 21 inserted successfully.
+Element 87 inserted successfully.
+Element 82 inserted successfully.
+Treap Display:
+(45,96)
+├──L(21,60)
+│   ├──L(15,32)
+│   │   ├──L(14,9)
+│   └──R(35,10)
+└──R(82,92)
+    ├──L(81,36)
+    └──R(87,31)
+        ├──L(86,16)
+New Treap created. ID: 3
+Element 18 inserted successfully.
+Element 99 inserted successfully.
+Element 3 inserted successfully.
+Element 93 inserted successfully.
+Element 40 inserted successfully.
+Element 54 inserted successfully.
+Element 16 inserted successfully.
+Treap Display:
+(54,91)
+├──L(16,87)
+│   ├──L(3,23)
+│   └──R(18,40)
+│       └──R(40,4)
+└──R(99,64)
+    ├──L(93,44)
+New Treap created. ID: 4
+Element 95 inserted successfully.
+Element 23 inserted successfully.
+Element 66 inserted successfully.
+Element 13 inserted successfully.
+Element 10 inserted successfully.
+Treap Display:
+(66,61)
+├──L(23,58)
+│   ├──L(13,30)
+│   │   ├──L(10,27)
+└──R(95,46)
+All treaps united successfully. New Treap ID: 0
+Is a treap
+Treap Display:
+(45,96)
+├──L(16,87)
+│   ├──L(15,32)
+│   │   ├──L(13,30)
+│   │   │   ├──L(10,27)
+│   │   │   │   ├──L(3,23)
+│   │   │   │   └──R(12,20)
+│   │   │   └──R(14,9)
+│   └──R(21,60)
+│       ├──L(18,40)
+│       └──R(23,58)
+│           └──R(24,55)
+│               └──R(31,51)
+│                   └──R(37,21)
+│                       ├──L(32,18)
+│                       │   └──R(35,10)
+│                       └──R(40,4)
+└──R(82,92)
+    ├──L(54,91)
+    │   ├──L(46,6)
+    │   └──R(75,78)
+    │       ├──L(68,77)
+    │       │   ├──L(66,61)
+    │       │   │   ├──L(63,33)
+    │       └──R(77,48)
+    │           └──R(81,36)
+    └──R(97,75)
+        ├──L(85,74)
+        │   └──R(88,53)
+        │       ├──L(87,31)
+        │       │   ├──L(86,16)
+        │       └──R(95,46)
+        │           ├──L(93,44)
+        └──R(99,64)

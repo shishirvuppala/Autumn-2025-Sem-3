@@ -1,0 +1,4 @@
+Element 1 inserted successfully.
+Element 1 deleted successfully.
+Element 1 not found.
+Number of accesses of Node data: 4

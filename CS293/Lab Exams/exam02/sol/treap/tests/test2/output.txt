@@ -1,0 +1,28 @@
+New Treap created. ID: 0
+Element 22 inserted successfully.
+Element 0 inserted successfully.
+Element 14 inserted successfully.
+Treap Display:
+(22,15)
+├──L(14,11)
+│   ├──L(0,5)
+Element 20 not found.
+Element 11 inserted successfully.
+Element 19 inserted successfully.
+Element 17 not found.
+Element 11 deleted successfully.
+Element 14 found.
+Element 22 deleted successfully.
+Element 19 deleted successfully.
+Element 0 deleted successfully.
+Element 25 not found.
+Element 14 found.
+Element 19 inserted successfully.
+Element 19 found.
+Element 14 found.
+Element 22 inserted successfully.
+Is a treap
+Treap Display:
+(19,14)
+├──L(14,11)
+└──R(22,1)

@@ -1,0 +1,178 @@
+New Treap created. ID: 0
+Element 175 inserted successfully.
+Element 97 inserted successfully.
+Element 148 inserted successfully.
+Element 126 inserted successfully.
+Element 141 inserted successfully.
+Element 104 inserted successfully.
+Element 41 inserted successfully.
+Element 145 inserted successfully.
+Element 192 inserted successfully.
+Element 60 inserted successfully.
+Element 3 inserted successfully.
+Element 156 inserted successfully.
+Element 99 inserted successfully.
+Element 65 inserted successfully.
+Element 13 inserted successfully.
+Element 55 inserted successfully.
+Element 45 inserted successfully.
+Element 181 inserted successfully.
+Element 150 inserted successfully.
+Element 44 inserted successfully.
+Element 127 inserted successfully.
+Element 33 inserted successfully.
+Element 72 inserted successfully.
+Element 100 inserted successfully.
+Element 146 inserted successfully.
+Treap Display:
+(45,173)
+├──L(33,167)
+│   ├──L(3,154)
+│   │   └──R(13,24)
+│   └──R(44,42)
+│       ├──L(41,9)
+└──R(175,161)
+    ├──L(65,142)
+    │   ├──L(60,36)
+    │   │   ├──L(55,31)
+    │   └──R(150,134)
+    │       ├──L(145,133)
+    │       │   ├──L(126,119)
+    │       │   │   ├──L(100,107)
+    │       │   │   │   ├──L(97,98)
+    │       │   │   │   │   ├──L(72,83)
+    │       │   │   │   │   └──R(99,1)
+    │       │   │   │   └──R(104,87)
+    │       │   │   └──R(141,108)
+    │       │   │       ├──L(127,86)
+    │       │   └──R(146,129)
+    │       │       └──R(148,45)
+    │       └──R(156,5)
+    └──R(192,116)
+        ├──L(181,35)
+Element 44 found.
+Element 92 inserted successfully.
+Element 47 inserted successfully.
+Element 44 deleted successfully.
+Element 65 deleted successfully.
+Element 55 deleted successfully.
+Element 132 inserted successfully.
+Element 72 found.
+Element 185 inserted successfully.
+Element 156 found.
+Element 145 deleted successfully.
+Element 150 deleted successfully.
+Element 17 not found.
+Element 127 found.
+Element 132 found.
+Element 40 not found.
+Element 105 inserted successfully.
+Element 127 found.
+Element 115 inserted successfully.
+Element 82 not found.
+Element 45 found.
+Element 92 found.
+Element 13 deleted successfully.
+Element 97 found.
+Element 141 found.
+Element 47 deleted successfully.
+Element 75 inserted successfully.
+Element 102 inserted successfully.
+Element 33 deleted successfully.
+Element 141 deleted successfully.
+Element 64 inserted successfully.
+Element 105 found.
+Element 83 not found.
+Element 0 inserted successfully.
+Element 64 deleted successfully.
+Element 163 inserted successfully.
+Element 92 deleted successfully.
+Element 60 found.
+Element 192 deleted successfully.
+Element 185 deleted successfully.
+Element 126 found.
+Element 56 inserted successfully.
+Element 31 inserted successfully.
+Element 104 deleted successfully.
+Element 57 inserted successfully.
+Element 181 found.
+Element 72 deleted successfully.
+Element 56 found.
+Element 78 inserted successfully.
+Element 137 inserted successfully.
+Element 23 not found.
+Element 45 deleted successfully.
+Element 102 deleted successfully.
+Element 81 not found.
+Element 95 not found.
+Element 31 deleted successfully.
+Element 167 not found.
+Element 93 not found.
+Element 41 deleted successfully.
+Element 125 not found.
+Element 138 inserted successfully.
+Element 78 deleted successfully.
+Element 60 deleted successfully.
+Element 119 not found.
+Element 123 inserted successfully.
+Element 146 deleted successfully.
+Element 91 inserted successfully.
+Element 3 found.
+Element 132 found.
+Element 97 deleted successfully.
+Element 108 inserted successfully.
+Element 181 deleted successfully.
+Element 126 deleted successfully.
+Element 57 deleted successfully.
+Element 39 not found.
+Element 48 inserted successfully.
+Element 131 inserted successfully.
+Element 91 found.
+Element 3 deleted successfully.
+Element 37 not found.
+Element 100 found.
+Element 56 found.
+Element 188 inserted successfully.
+Element 46 inserted successfully.
+Element 29 not found.
+Element 125 inserted successfully.
+Element 132 deleted successfully.
+Element 170 inserted successfully.
+Element 46 found.
+Element 119 inserted successfully.
+Element 162 not found.
+Element 119 deleted successfully.
+Element 138 found.
+Element 172 inserted successfully.
+Element 175 deleted successfully.
+Element 115 found.
+Element 56 found.
+Element 147 inserted successfully.
+Element 115 found.
+Element 125 found.
+Is a treap
+Treap Display:
+(48,197)
+├──L(46,189)
+│   ├──L(0,37)
+└──R(56,186)
+    └──R(137,180)
+        ├──L(131,171)
+        │   ├──L(91,168)
+        │   │   ├──L(75,50)
+        │   │   └──R(115,141)
+        │   │       ├──L(100,107)
+        │   │       │   ├──L(99,1)
+        │   │       │   └──R(108,71)
+        │   │       │       ├──L(105,40)
+        │   │       └──R(127,86)
+        │   │           ├──L(125,70)
+        │   │           │   ├──L(123,43)
+        └──R(170,177)
+            ├──L(163,175)
+            │   ├──L(138,116)
+            │   │   └──R(147,109)
+            │   │       └──R(148,45)
+            │   │           └──R(156,5)
+            └──R(188,121)
+                ├──L(172,13)

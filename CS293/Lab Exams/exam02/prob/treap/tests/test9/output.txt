@@ -1,0 +1,55 @@
+New Treap created. ID: 0
+Element 26 inserted successfully.
+Element 21 inserted successfully.
+Element 17 inserted successfully.
+Element 23 inserted successfully.
+Treap Display:
+(17,36)
+└──R(23,13)
+    ├──L(21,1)
+    └──R(26,7)
+New Treap created. ID: 1
+Element 4 inserted successfully.
+Element 27 inserted successfully.
+Element 20 inserted successfully.
+Element 32 inserted successfully.
+Treap Display:
+(4,31)
+└──R(20,10)
+    └──R(27,6)
+        └──R(32,4)
+New Treap created. ID: 2
+Element 12 inserted successfully.
+Element 31 inserted successfully.
+Treap Display:
+(31,29)
+├──L(12,12)
+New Treap created. ID: 3
+Element 22 inserted successfully.
+Treap Display:
+(22,3)
+New Treap created. ID: 4
+Element 7 inserted successfully.
+Element 19 inserted successfully.
+Element 33 inserted successfully.
+Treap Display:
+(7,26)
+└──R(33,25)
+    ├──L(19,19)
+All treaps united successfully. New Treap ID: 0
+Is a treap
+Treap Display:
+(17,36)
+├──L(4,31)
+│   └──R(7,26)
+│       └──R(12,12)
+└──R(31,29)
+    ├──L(19,19)
+    │   └──R(23,13)
+    │       ├──L(20,10)
+    │       │   └──R(22,3)
+    │       │       ├──L(21,1)
+    │       └──R(26,7)
+    │           └──R(27,6)
+    └──R(33,25)
+        ├──L(32,4)

@@ -1,0 +1,103 @@
+New Treap created. ID: 0
+build_sorted gave a valid Treap
+Element 123 found.
+Element 173 deleted successfully.
+Element 239 deleted successfully.
+Element 117 deleted successfully.
+Element 123 found.
+Element 190 deleted successfully.
+Element 242 found.
+Element 168 not found.
+Element 246 deleted successfully.
+Element 122 deleted successfully.
+Element 281 deleted successfully.
+Element 35 inserted successfully.
+Element 129 deleted successfully.
+Element 275 deleted successfully.
+Element 277 found.
+Element 182 deleted successfully.
+Element 77 inserted successfully.
+Element 203 found.
+Element 169 deleted successfully.
+Element 149 not found.
+Element 106 deleted successfully.
+Element 219 deleted successfully.
+Element 265 deleted successfully.
+Element 2 inserted successfully.
+Element 136 found.
+Element 244 deleted successfully.
+Element 199 found.
+Element 115 deleted successfully.
+Element 59 inserted successfully.
+Element 100 not found.
+Element 91 not found.
+Element 28 inserted successfully.
+Element 193 deleted successfully.
+Element 227 found.
+Element 155 found.
+Element 139 deleted successfully.
+Element 64 inserted successfully.
+Element 59 deleted successfully.
+Element 274 deleted successfully.
+Element 137 not found.
+Element 224 deleted successfully.
+Element 188 deleted successfully.
+Element 270 deleted successfully.
+Element 277 deleted successfully.
+Element 111 deleted successfully.
+Element 280 deleted successfully.
+Element 87 not found.
+Element 147 deleted successfully.
+Element 222 deleted successfully.
+Element 123 deleted successfully.
+Element 107 inserted successfully.
+Element 136 deleted successfully.
+Element 115 inserted successfully.
+Element 114 deleted successfully.
+Element 132 deleted successfully.
+Element 144 found.
+Element 153 deleted successfully.
+Element 148 deleted successfully.
+Element 77 deleted successfully.
+Element 158 deleted successfully.
+Element 271 deleted successfully.
+Element 67 not found.
+Element 141 found.
+Element 278 deleted successfully.
+Element 120 deleted successfully.
+Element 197 found.
+Element 163 deleted successfully.
+Element 189 inserted successfully.
+Element 98 found.
+Element 210 deleted successfully.
+Element 47 not found.
+Element 73 not found.
+Element 130 not found.
+Element 248 found.
+Element 197 deleted successfully.
+Element 162 deleted successfully.
+Element 236 deleted successfully.
+Element 150 found.
+Element 135 deleted successfully.
+Element 172 deleted successfully.
+Element 166 found.
+Element 104 deleted successfully.
+Element 166 deleted successfully.
+Element 241 found.
+Element 255 found.
+Element 188 not found.
+Element 204 deleted successfully.
+Element 163 not found.
+Element 107 found.
+Element 179 deleted successfully.
+Element 242 deleted successfully.
+Element 126 found.
+Element 141 deleted successfully.
+Element 126 deleted successfully.
+Element 28 found.
+Element 216 deleted successfully.
+Element 101 deleted successfully.
+Element 108 found.
+Element 263 found.
+Element 125 deleted successfully.
+Is a treap

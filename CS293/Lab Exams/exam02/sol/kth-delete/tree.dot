@@ -1,0 +1,12 @@
+digraph G {
+  node [shape=circle];
+  n0 [label="49"];
+  n1 [label="15"];
+  n2 [label="38"];
+  n1 -> n2 [label="R"];
+  n3 [label="57"];
+  n4 [label="76"];
+  n3 -> n4 [label="R"];
+  n0 -> n1 [label="L"];
+  n0 -> n3 [label="R"];
+}

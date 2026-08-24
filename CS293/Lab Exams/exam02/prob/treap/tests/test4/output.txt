@@ -1,0 +1,77 @@
+New Treap created. ID: 0
+Element 48 inserted successfully.
+Element 65 inserted successfully.
+Element 70 inserted successfully.
+Element 24 inserted successfully.
+Element 6 inserted successfully.
+Element 13 inserted successfully.
+Element 41 inserted successfully.
+Element 34 inserted successfully.
+Element 1 inserted successfully.
+Element 31 inserted successfully.
+Treap Display:
+(1,75)
+└──R(31,69)
+    ├──L(24,30)
+    │   ├──L(13,26)
+    │   │   ├──L(6,13)
+    └──R(65,61)
+        ├──L(41,15)
+        │   ├──L(34,1)
+        │   └──R(48,4)
+        └──R(70,27)
+Element 78 inserted successfully.
+Element 53 inserted successfully.
+Element 70 deleted successfully.
+Element 65 found.
+Element 53 found.
+Element 52 inserted successfully.
+Element 50 inserted successfully.
+Element 59 not found.
+Element 6 found.
+Element 12 not found.
+Element 78 deleted successfully.
+Element 32 not found.
+Element 7 inserted successfully.
+Element 50 found.
+Element 50 found.
+Element 31 deleted successfully.
+Element 50 deleted successfully.
+Element 74 inserted successfully.
+Element 6 deleted successfully.
+Element 24 deleted successfully.
+Element 7 found.
+Element 68 inserted successfully.
+Element 57 inserted successfully.
+Element 41 deleted successfully.
+Element 10 inserted successfully.
+Element 52 found.
+Element 60 inserted successfully.
+Element 7 deleted successfully.
+Element 10 deleted successfully.
+Element 14 inserted successfully.
+Element 61 not found.
+Element 68 found.
+Element 65 found.
+Element 41 inserted successfully.
+Element 22 inserted successfully.
+Element 59 not found.
+Element 63 inserted successfully.
+Element 48 deleted successfully.
+Element 53 deleted successfully.
+Element 75 not found.
+Is a treap
+Treap Display:
+(14,76)
+├──L(1,75)
+│   └──R(13,26)
+└──R(57,69)
+    ├──L(22,31)
+    │   └──R(41,27)
+    │       ├──L(34,1)
+    │       └──R(52,21)
+    └──R(65,61)
+        ├──L(60,51)
+        │   └──R(63,30)
+        └──R(74,57)
+            ├──L(68,48)

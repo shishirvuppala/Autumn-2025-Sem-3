@@ -1,0 +1,3 @@
+New Treap created. ID: 0
+build_sorted gave a valid Treap
+Is a treap

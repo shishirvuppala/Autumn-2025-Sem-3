@@ -1,0 +1,8 @@
+Element 2 inserted successfully.
+Element 5 inserted successfully.
+Element 3 inserted successfully.
+Element 4 inserted successfully.
+Element 3 deleted successfully.
+Element 2 deleted successfully.
+Element 5 found.
+Number of accesses of Node data: 18
